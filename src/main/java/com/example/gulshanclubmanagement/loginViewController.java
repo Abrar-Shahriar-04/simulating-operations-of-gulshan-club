@@ -90,16 +90,17 @@ public class loginViewController
             mainPane.getChildren().setAll(node);
         }
 
-        /*else if (userTypeComboBox.getValue().equals("Club Receptionist")) {
+        else if (userTypeComboBox.getValue().equals("Club Receptionist")) {
             FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/gulshanclubmanagement/Abrar_2530766/Club_Receptionist/receptionist_dashboard.fxml"));
             Node node = fxmlLoader.load();
             mainPane.getChildren().setAll(node);
+        }
 
-            else if (userTypeComboBox.getValue().equals("Restaurant Manager")) {
+        else if (userTypeComboBox.getValue().equals("Restaurant Manager")) {
             FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/gulshanclubmanagement/Abrar_2530766/Club_Restaurant_Manager/restaurant_manager_dashboard.fxml"));
             Node node = fxmlLoader.load();
             mainPane.getChildren().setAll(node);
-         */
+        }
 
 
 
