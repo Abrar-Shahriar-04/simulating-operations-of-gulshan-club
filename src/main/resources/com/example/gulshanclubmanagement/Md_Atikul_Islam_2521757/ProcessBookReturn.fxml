@@ -7,14 +7,12 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-
 <AnchorPane fx:id="mainPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gulshanclubmanagement.Md_Atikul_Islam_2521757.ProcessBookReturnController">
    <children>
       <Text layoutX="45.0" layoutY="33.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Book Title" />
       <Text layoutX="326.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Author" />
-      <Button fx:id="processBookReturnButtonOA" layoutX="178.0" layoutY="49.0" mnemonicParsing="false" text="Process Book Return" />
+      <Button layoutX="371.0" layoutY="51.0" mnemonicParsing="false" onAction="#processBookReturnButtonOA" text="Process Book Return" />
       <Button layoutX="487.0" layoutY="303.0" mnemonicParsing="false" onAction="#backButtonOA" text="Back" />
-      <TextField fx:id="titleTF" layoutX="112.0" layoutY="15.0" />
       <TextField fx:id="authorTF" layoutX="385.0" layoutY="16.0" />
       <TableView fx:id="processBookReturnTV" layoutX="3.0" layoutY="89.0" prefHeight="200.0" prefWidth="593.0">
          <columns>
@@ -28,5 +26,8 @@
             <TableColumn fx:id="renewCountTC" prefWidth="76.66668701171875" text="RenewCount" />
          </columns>
       </TableView>
+      <Text layoutX="14.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Contact Number" />
+      <TextField fx:id="titleTF" layoutX="111.0" layoutY="16.0" />
+      <TextField fx:id="contactNumberTF" layoutX="111.0" layoutY="51.0" />
    </children>
 </AnchorPane>

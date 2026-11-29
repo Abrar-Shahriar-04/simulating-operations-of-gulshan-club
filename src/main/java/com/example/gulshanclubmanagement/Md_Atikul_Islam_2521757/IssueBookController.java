@@ -129,14 +129,14 @@ public class IssueBookController
 
     @javafx.fxml.FXML
     public void issueBookButtonOA(ActionEvent actionEvent) {
-        if (titleTF.getText().isEmpty() || authorTF.getText().isEmpty() || authorTF.getText().isEmpty()){
+        if (titleTF.getText().isEmpty() || authorTF.getText().isEmpty() || contactNoTF.getText().isEmpty()){
             Alert a=new Alert(Alert.AlertType.ERROR);
             a.setContentText("Please fill the required fields");
             a.showAndWait();
             return;
         }
 
-        Boolean check=false;
+        boolean check=false;
         for (Book d:y){
             if (d.getTitle().equals(titleTF.getText()) && d.getAuthor().equals(authorTF.getText())){
                 check=true;
