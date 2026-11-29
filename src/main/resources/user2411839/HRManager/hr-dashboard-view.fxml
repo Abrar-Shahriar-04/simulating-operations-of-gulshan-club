@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="680.0" prefWidth="1080.0" style="-fx-background-color: #f2f5f9;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user_2411839_controller.HRDashboardController">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="12.0" style="-fx-background-color: #1f3a5f;">
+            <padding>
+                <Insets bottom="14.0" left="20.0" right="20.0" top="14.0" />
+            </padding>
+            <Label style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" text="HR Manager Dashboard" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="userLabel" style="-fx-text-fill: white;" text="Name/ID" />
+            <Button onAction="#onLogOutClick" text="Log Out" />
+        </HBox>
+    </top>
+
+    <left>
+        <VBox prefWidth="250.0" spacing="6.0" style="-fx-background-color: white;">
+            <padding>
+                <Insets bottom="16.0" left="14.0" right="14.0" top="16.0" />
+            </padding>
+            <Label style="-fx-font-weight: bold;" text="Menu" />
+            <Button maxWidth="Infinity" onAction="#onRegisterStaffClick" text="Register New Staff Profile" />
+            <Button maxWidth="Infinity" onAction="#onAttendanceClick" text="Log Daily Staff Attendance" />
+            <Button maxWidth="Infinity" onAction="#onLeaveClick" text="Process Leave Applications" />
+            <Button maxWidth="Infinity" onAction="#onEmployeeSearchClick" text="Search Employee Profile" />
+            <Button maxWidth="Infinity" onAction="#onDepartmentListClick" text="Department Employee List" />
+            <Button maxWidth="Infinity" onAction="#onSalaryClick" text="Calculate Monthly Salary" />
+            <Button maxWidth="Infinity" onAction="#onPayrollExportClick" text="Save Payroll Summary" />
+            <Button maxWidth="Infinity" onAction="#onClearFormClick" text="Clear HR Form Inputs" />
+        </VBox>
+    </left>
+
+    <center>
+        <VBox alignment="CENTER" spacing="10.0">
+            <Label style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Welcome to the HR Manager Dashboard" />
+            <Label text="Select a module from the menu to start working." />
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="520" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.DailySpecialsController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Manage Daily Specials" styleClass="title"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Dish" prefWidth="150"/>
+        <ComboBox fx:id="dishBox" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Special price (Tk)" prefWidth="150"/>
+        <TextField fx:id="priceField" promptText="e.g. 299" prefWidth="260"/>
+    </HBox>
+    <Button text="Set Special" onAction="#handleSetSpecial"/>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

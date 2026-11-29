@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="520" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.RegisterStaffController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Register New Staff Profile" styleClass="title"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Full name" prefWidth="150"/>
+        <TextField fx:id="nameField" promptText="" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Staff ID" prefWidth="150"/>
+        <TextField fx:id="idField" promptText="numeric ID" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Phone number" prefWidth="150"/>
+        <TextField fx:id="phoneField" promptText="11 digits" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Department" prefWidth="150"/>
+        <ComboBox fx:id="deptBox" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Joining date" prefWidth="150"/>
+        <DatePicker fx:id="joinDatePicker" prefWidth="260"/>
+    </HBox>
+    <Button text="Save Profile" onAction="#handleSave"/>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

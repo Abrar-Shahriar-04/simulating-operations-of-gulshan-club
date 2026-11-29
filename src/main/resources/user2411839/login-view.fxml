@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="14.0" style="-fx-background-color: #f2f5f9;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user_2411839_controller.LoginController">
+    <padding>
+        <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+    </padding>
+
+    <Label style="-fx-font-size: 24px; -fx-font-weight: bold;" text="Gulshan Club" />
+    <Label style="-fx-font-size: 14px;" text="Kitchen Manager and HR Manager Workspace" />
+
+    <VBox maxWidth="380.0" spacing="10.0" style="-fx-background-color: white; -fx-background-radius: 8; -fx-border-color: #d8dee9; -fx-border-radius: 8;">
+        <padding>
+            <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+        </padding>
+
+        <Label text="User ID" />
+        <TextField fx:id="userIdField" promptText="4 or 7 digit user ID" />
+
+        <Label text="Password" />
+        <PasswordField fx:id="passwordField" promptText="Minimum 8 characters (letters and digits)" />
+
+        <HBox spacing="10.0">
+            <Button fx:id="loginButton" defaultButton="true" onAction="#onLoginClick" text="Log in" />
+        </HBox>
+
+        <Label fx:id="messageLabel" style="-fx-text-fill: #b00020;" wrapText="true" />
+    </VBox>
+
+    <Label style="-fx-text-fill: #6b7280;" text="Kitchen Manager: 7777 / Kitchen2026          HR Manager: 8888 / HRManager2026" />
+</VBox>

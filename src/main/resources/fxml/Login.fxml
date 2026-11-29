@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="460" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.LoginController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Gulshan Club Management System" styleClass="title"/>
+    <Label text="Please log in" styleClass="subtitle"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="User ID" prefWidth="150"/>
+        <TextField fx:id="userIdField" promptText="4 or 7 digit ID" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Password" prefWidth="150"/>
+        <PasswordField fx:id="passwordField" promptText="Password" prefWidth="260"/>
+    </HBox>
+    <Label fx:id="errorLabel" text="" styleClass="error-label"/>
+    <Button fx:id="loginButton" defaultButton="true" text="Login" onAction="#handleLogin"/>
+</VBox>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="780" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.LeaveController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Process Leave Applications" styleClass="title"/>
+    <TableView fx:id="leaveTable" prefHeight="220">
+            <columns>
+                <TableColumn text="Leave ID" prefWidth="90"><cellValueFactory><PropertyValueFactory property="leaveId"/></cellValueFactory></TableColumn>
+                <TableColumn text="Staff ID" prefWidth="100"><cellValueFactory><PropertyValueFactory property="staffId"/></cellValueFactory></TableColumn>
+                <TableColumn text="Reason" prefWidth="380"><cellValueFactory><PropertyValueFactory property="reason"/></cellValueFactory></TableColumn>
+                <TableColumn text="Status" prefWidth="110"><cellValueFactory><PropertyValueFactory property="status"/></cellValueFactory></TableColumn>
+            </columns>
+        </TableView>
+    <Label fx:id="detailsLabel" text="Select an application to see its details."/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Decision" prefWidth="150"/>
+        <ComboBox fx:id="statusBox" prefWidth="260"/>
+    </HBox>
+    <Button text="Update Status" onAction="#handleUpdate"/>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

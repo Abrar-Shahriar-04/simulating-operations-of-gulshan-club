@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="780" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.GroceryRequestController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Grocery Request" styleClass="title"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Item name" prefWidth="150"/>
+        <TextField fx:id="itemField" promptText="e.g. Potato" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Quantity" prefWidth="150"/>
+        <TextField fx:id="quantityField" promptText="e.g. 10" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Unit" prefWidth="150"/>
+        <ComboBox fx:id="unitBox" prefWidth="260"/>
+    </HBox>
+    <Button text="Send Request" onAction="#handleSend"/>
+    <TableView fx:id="requestTable" prefHeight="180">
+            <columns>
+                <TableColumn text="Item" prefWidth="250"><cellValueFactory><PropertyValueFactory property="itemName"/></cellValueFactory></TableColumn>
+                <TableColumn text="Quantity" prefWidth="120"><cellValueFactory><PropertyValueFactory property="quantity"/></cellValueFactory></TableColumn>
+                <TableColumn text="Unit" prefWidth="100"><cellValueFactory><PropertyValueFactory property="unit"/></cellValueFactory></TableColumn>
+                <TableColumn text="Date" prefWidth="150"><cellValueFactory><PropertyValueFactory property="requestDate"/></cellValueFactory></TableColumn>
+            </columns>
+        </TableView>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

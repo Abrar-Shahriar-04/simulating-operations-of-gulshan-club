@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="520" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.ClearHrFormController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="HR Form (Clear Inputs)" styleClass="title"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Full name" prefWidth="150"/>
+        <TextField fx:id="nameField" promptText="" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Staff ID" prefWidth="150"/>
+        <TextField fx:id="idField" promptText="" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Phone" prefWidth="150"/>
+        <TextField fx:id="phoneField" promptText="" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Department" prefWidth="150"/>
+        <ComboBox fx:id="deptBox" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Date" prefWidth="150"/>
+        <DatePicker fx:id="datePicker" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Notes" prefWidth="150"/>
+        <TextArea fx:id="notesArea" prefRowCount="3" prefWidth="260"/>
+    </HBox>
+    <Button text="Clear Form" onAction="#handleClear"/>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

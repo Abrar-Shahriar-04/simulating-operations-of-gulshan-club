@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user_2411839_controller.RegisterStaffController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Button mnemonicParsing="false" onAction="#onDashboardClick" text="Dashboard" textFill="#2c4fff" />
+    <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Register New Staff Profile" />
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="Full name" />
+        <TextField fx:id="fullNameField" prefWidth="260.0" promptText="" />
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="Staff ID" />
+        <TextField fx:id="staffIdField" prefWidth="260.0" promptText="numeric ID" />
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="Phone number" />
+        <TextField fx:id="phoneField" prefWidth="260.0" promptText="11 digits" />
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="Department" />
+        <ComboBox fx:id="departmentComboBox" prefWidth="260.0" />
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="Joining date" />
+        <DatePicker fx:id="joiningDatePicker" prefWidth="260.0" />
+    </HBox>
+    <Button onAction="#onSaveProfileClick" text="Save Profile" />
+    <TableView fx:id="employeeTable" prefHeight="200.0">
+        <columns>
+            <TableColumn fx:id="staffIdColumn" prefWidth="100.0" text="Staff ID" />
+            <TableColumn fx:id="fullNameColumn" prefWidth="240.0" text="Full Name" />
+            <TableColumn fx:id="phoneColumn" prefWidth="160.0" text="Phone" />
+            <TableColumn fx:id="departmentColumn" prefWidth="160.0" text="Department" />
+            <TableColumn fx:id="joiningDateColumn" prefWidth="140.0" text="Joining Date" />
+        </columns>
+    </TableView>
+    <Label fx:id="statusLabel" style="-fx-font-weight: bold;" text="" />
+</VBox>

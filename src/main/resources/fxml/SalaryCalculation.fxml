@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="520" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.SalaryController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Calculate Monthly Salary" styleClass="title"/>
+    <Label text="Net = (Basic / 30) x Present Days" styleClass="subtitle"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Staff ID" prefWidth="150"/>
+        <TextField fx:id="idField" promptText="" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Basic salary" prefWidth="150"/>
+        <TextField fx:id="basicField" promptText="e.g. 30000" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Present days" prefWidth="150"/>
+        <TextField fx:id="daysField" promptText="0 - 31" prefWidth="260"/>
+    </HBox>
+    <Button text="Calculate Net Salary" onAction="#handleCalculate"/>
+    <Label fx:id="resultLabel" text="" styleClass="result-label"/>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

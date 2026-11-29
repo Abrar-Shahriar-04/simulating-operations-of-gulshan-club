@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="620" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.KitchenDashboardController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Kitchen Manager Dashboard" styleClass="title"/>
+    <Label fx:id="welcomeLabel" text="Welcome" styleClass="subtitle"/>
+    <FlowPane hgap="15" vgap="15" prefWrapLength="520">
+        <Button text="Check Kitchen Stock" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="KitchenStock.fxml"/></userData></Button>
+        <Button text="Update Item Availability" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="MenuAvailability.fxml"/></userData></Button>
+        <Button text="Kitchen Hygiene Log" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="HygieneLog.fxml"/></userData></Button>
+        <Button text="Grocery Request" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="GroceryRequest.fxml"/></userData></Button>
+        <Button text="Staff Duty Schedule" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="KitchenStaffSchedule.fxml"/></userData></Button>
+        <Button text="Daily Meal Summary Chart" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="MealChart.fxml"/></userData></Button>
+        <Button text="Manage Daily Specials" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="DailySpecials.fxml"/></userData></Button>
+        <Button text="Track Order Status" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="OrderStatus.fxml"/></userData></Button>
+    </FlowPane>
+    <Button text="Logout" onAction="#logout"/>
+</VBox>

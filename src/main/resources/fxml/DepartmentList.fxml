@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="780" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.DepartmentListController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Department Employee List" styleClass="title"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Department" prefWidth="150"/>
+        <ComboBox fx:id="deptBox" prefWidth="260"/>
+    </HBox>
+    <Button text="Filter" onAction="#handleFilter"/>
+    <TableView fx:id="employeeTable" prefHeight="240">
+            <columns>
+                <TableColumn text="Staff ID" prefWidth="90"><cellValueFactory><PropertyValueFactory property="staffId"/></cellValueFactory></TableColumn>
+                <TableColumn text="Name" prefWidth="200"><cellValueFactory><PropertyValueFactory property="fullName"/></cellValueFactory></TableColumn>
+                <TableColumn text="Phone" prefWidth="130"><cellValueFactory><PropertyValueFactory property="phone"/></cellValueFactory></TableColumn>
+                <TableColumn text="Department" prefWidth="120"><cellValueFactory><PropertyValueFactory property="department"/></cellValueFactory></TableColumn>
+                <TableColumn text="Joined" prefWidth="110"><cellValueFactory><PropertyValueFactory property="joiningDate"/></cellValueFactory></TableColumn>
+            </columns>
+        </TableView>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

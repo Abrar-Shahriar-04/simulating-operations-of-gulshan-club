@@ -1,0 +1,7 @@
+M01|Chicken Biryani|Main Course|350.0|true|false|0.0
+M02|Beef Tehari|Main Course|380.0|true|false|0.0
+M03|Grilled Fish|Main Course|520.0|true|false|0.0
+M04|Chicken Soup|Starter|220.0|true|false|0.0
+M05|Caesar Salad|Starter|250.0|true|false|0.0
+M06|Firni|Dessert|120.0|true|false|0.0
+M07|Fresh Lime Soda|Beverage|90.0|true|false|0.0

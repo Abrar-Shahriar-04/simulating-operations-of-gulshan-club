@@ -1,0 +1,3 @@
+L01|3001|Medical leave for 2 days|Pending
+L02|3004|Family function|Pending
+L03|3002|Personal work|Approved

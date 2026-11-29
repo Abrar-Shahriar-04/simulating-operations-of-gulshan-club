@@ -1,0 +1,9 @@
+S01|Rice|Grains|50.0|kg
+S02|Chicken|Meat|25.0|kg
+S03|Beef|Meat|18.0|kg
+S04|Cooking Oil|Oil|30.0|litre
+S05|Onion|Vegetables|40.0|kg
+S06|Tomato|Vegetables|22.0|kg
+S07|Milk|Dairy|35.0|litre
+S08|Flour|Grains|45.0|kg
+S09|Fish|Seafood|15.0|kg

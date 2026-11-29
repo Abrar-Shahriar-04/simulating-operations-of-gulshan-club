@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="780" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.HygieneLogController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Kitchen Hygiene Log" styleClass="title"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Date" prefWidth="150"/>
+        <DatePicker fx:id="datePicker" prefWidth="260"/>
+    </HBox>
+    <CheckBox fx:id="cbFloors" text="Floors cleaned"/>
+    <CheckBox fx:id="cbCounters" text="Counters sanitized"/>
+    <CheckBox fx:id="cbUtensils" text="Utensils washed"/>
+    <CheckBox fx:id="cbFridge" text="Fridge cleaned"/>
+    <CheckBox fx:id="cbBins" text="Bins emptied"/>
+    <CheckBox fx:id="cbStaff" text="Staff hygiene checked"/>
+    <Button text="Save Log" onAction="#handleSave"/>
+    <TableView fx:id="logTable" prefHeight="160">
+            <columns>
+                <TableColumn text="Date" prefWidth="120"><cellValueFactory><PropertyValueFactory property="date"/></cellValueFactory></TableColumn>
+                <TableColumn text="Completed tasks" prefWidth="560"><cellValueFactory><PropertyValueFactory property="tasks"/></cellValueFactory></TableColumn>
+            </columns>
+        </TableView>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

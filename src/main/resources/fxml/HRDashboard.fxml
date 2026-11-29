@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="620" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.HRDashboardController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="HR Manager Dashboard" styleClass="title"/>
+    <Label fx:id="welcomeLabel" text="Welcome" styleClass="subtitle"/>
+    <FlowPane hgap="15" vgap="15" prefWrapLength="520">
+        <Button text="Register New Staff Profile" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="RegisterStaff.fxml"/></userData></Button>
+        <Button text="Log Daily Staff Attendance" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="DailyAttendance.fxml"/></userData></Button>
+        <Button text="Process Leave Applications" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="LeaveApplications.fxml"/></userData></Button>
+        <Button text="Search Employee Profile" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="EmployeeSearch.fxml"/></userData></Button>
+        <Button text="Department Employee List" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="DepartmentList.fxml"/></userData></Button>
+        <Button text="Calculate Monthly Salary" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="SalaryCalculation.fxml"/></userData></Button>
+        <Button text="Save Payroll Summary" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="PayrollExport.fxml"/></userData></Button>
+        <Button text="Clear HR Form Inputs" onAction="#openPage" styleClass="menu-button-green"><userData><String fx:value="ClearHrForm.fxml"/></userData></Button>
+    </FlowPane>
+    <Button text="Logout" onAction="#logout"/>
+</VBox>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user_2411839_controller.SalaryCalculationController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Button mnemonicParsing="false" onAction="#onDashboardClick" text="Dashboard" textFill="#2c4fff" />
+    <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Calculate Monthly Salary" />
+    <Label text="Net salary = (Basic salary / 30) x Present days" />
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="Staff ID" />
+        <TextField fx:id="staffIdField" prefWidth="260.0" promptText="" />
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="Basic salary" />
+        <TextField fx:id="basicSalaryField" prefWidth="260.0" promptText="e.g. 30000" />
+    </HBox>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="Present days" />
+        <TextField fx:id="presentDaysField" prefWidth="260.0" promptText="0 - 31" />
+    </HBox>
+    <Button onAction="#onCalculateClick" text="Calculate Net Salary" />
+    <Label fx:id="netSalaryLabel" style="-fx-font-size: 16px; -fx-font-weight: bold;" text="" />
+    <Label fx:id="statusLabel" style="-fx-font-weight: bold;" text="" />
+</VBox>

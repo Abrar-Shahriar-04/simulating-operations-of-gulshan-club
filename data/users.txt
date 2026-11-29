@@ -1,0 +1,2 @@
+1001|Kitchen Manager|kitchen123|KITCHEN_MANAGER
+2001|HR Manager|hr123|HR_MANAGER

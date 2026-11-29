@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="780" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.OrderStatusController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Track Order Status" styleClass="title"/>
+    <Label text="Select an order, choose a status, then update." styleClass="subtitle"/>
+    <TableView fx:id="orderTable" prefHeight="220">
+            <columns>
+                <TableColumn text="Order ID" prefWidth="100"><cellValueFactory><PropertyValueFactory property="orderId"/></cellValueFactory></TableColumn>
+                <TableColumn text="Table" prefWidth="100"><cellValueFactory><PropertyValueFactory property="tableNo"/></cellValueFactory></TableColumn>
+                <TableColumn text="Items" prefWidth="380"><cellValueFactory><PropertyValueFactory property="items"/></cellValueFactory></TableColumn>
+                <TableColumn text="Status" prefWidth="120"><cellValueFactory><PropertyValueFactory property="status"/></cellValueFactory></TableColumn>
+            </columns>
+        </TableView>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="New status" prefWidth="150"/>
+        <ComboBox fx:id="statusBox" prefWidth="260"/>
+    </HBox>
+    <Button text="Update Status" onAction="#handleUpdate"/>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

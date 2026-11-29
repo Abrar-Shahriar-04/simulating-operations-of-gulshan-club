@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="680.0" prefWidth="1080.0" style="-fx-background-color: #f2f5f9;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user_2411839_controller.KitchenDashboardController">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="12.0" style="-fx-background-color: #1f3a5f;">
+            <padding>
+                <Insets bottom="14.0" left="20.0" right="20.0" top="14.0" />
+            </padding>
+            <Label style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" text="Kitchen Manager Dashboard" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="userLabel" style="-fx-text-fill: white;" text="Name/ID" />
+            <Button onAction="#onLogOutClick" text="Log Out" />
+        </HBox>
+    </top>
+
+    <left>
+        <VBox prefWidth="250.0" spacing="6.0" style="-fx-background-color: white;">
+            <padding>
+                <Insets bottom="16.0" left="14.0" right="14.0" top="16.0" />
+            </padding>
+            <Label style="-fx-font-weight: bold;" text="Menu" />
+            <Button maxWidth="Infinity" onAction="#onStockClick" text="Check Kitchen Stock" />
+            <Button maxWidth="Infinity" onAction="#onAvailabilityClick" text="Update Item Availability" />
+            <Button maxWidth="Infinity" onAction="#onHygieneClick" text="Kitchen Hygiene Log" />
+            <Button maxWidth="Infinity" onAction="#onGroceryClick" text="Grocery Request" />
+            <Button maxWidth="Infinity" onAction="#onDutyScheduleClick" text="Staff Duty Schedule" />
+            <Button maxWidth="Infinity" onAction="#onMealChartClick" text="Daily Meal Summary Chart" />
+            <Button maxWidth="Infinity" onAction="#onDailySpecialClick" text="Manage Daily Specials" />
+            <Button maxWidth="Infinity" onAction="#onOrderStatusClick" text="Track Order Status" />
+        </VBox>
+    </left>
+
+    <center>
+        <VBox alignment="CENTER" spacing="10.0">
+            <Label style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Welcome to the Kitchen Manager Dashboard" />
+            <Label text="Select a module from the menu to start working." />
+        </VBox>
+    </center>
+</BorderPane>

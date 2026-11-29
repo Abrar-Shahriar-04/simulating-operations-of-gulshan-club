@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="520" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.MenuAvailabilityController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Update Item Availability" styleClass="title"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Food item" prefWidth="150"/>
+        <ComboBox fx:id="foodBox" prefWidth="260" onAction="#handleSelect"/>
+    </HBox>
+    <Label fx:id="currentStatusLabel" text="Current status: -"/>
+    <CheckBox fx:id="outOfStockCheck" text="Out of stock"/>
+    <Button text="Update status" onAction="#handleUpdate"/>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

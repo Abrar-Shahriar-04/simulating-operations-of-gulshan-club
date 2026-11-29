@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="780" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gulshanclub.controller.KitchenStockController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <Label text="Check Kitchen Stock" styleClass="title"/>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Category" prefWidth="150"/>
+        <ComboBox fx:id="categoryBox" prefWidth="260" onAction="#handleCategory"/>
+    </HBox>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Item name" prefWidth="150"/>
+        <TextField fx:id="searchField" promptText="e.g. Rice" prefWidth="260"/>
+    </HBox>
+    <HBox spacing="10"><Button text="Search" onAction="#handleSearch"/><Button text="Reset" onAction="#handleReset"/></HBox>
+    <TableView fx:id="stockTable" prefHeight="260">
+            <columns>
+                <TableColumn text="Item" prefWidth="220"><cellValueFactory><PropertyValueFactory property="name"/></cellValueFactory></TableColumn>
+                <TableColumn text="Category" prefWidth="160"><cellValueFactory><PropertyValueFactory property="category"/></cellValueFactory></TableColumn>
+                <TableColumn text="Quantity" prefWidth="120"><cellValueFactory><PropertyValueFactory property="quantity"/></cellValueFactory></TableColumn>
+                <TableColumn text="Unit" prefWidth="100"><cellValueFactory><PropertyValueFactory property="unit"/></cellValueFactory></TableColumn>
+            </columns>
+        </TableView>
+    <Button text="Back" onAction="#goBack"/>
+</VBox>

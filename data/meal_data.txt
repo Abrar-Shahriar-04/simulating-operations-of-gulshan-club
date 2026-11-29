@@ -1,0 +1,9 @@
+2026-11-27|Main Course|45
+2026-11-27|Main Course|20
+2026-11-27|Starter|30
+2026-11-27|Dessert|22
+2026-11-27|Beverage|60
+2026-11-26|Main Course|52
+2026-11-26|Starter|28
+2026-11-26|Dessert|18
+2026-11-26|Beverage|55

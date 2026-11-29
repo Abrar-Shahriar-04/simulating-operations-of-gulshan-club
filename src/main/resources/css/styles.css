@@ -1,0 +1,7 @@
+.title { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #1b4332; }
+.subtitle { -fx-font-size: 14px; -fx-text-fill: #555555; }
+.button { -fx-cursor: hand; -fx-background-radius: 6; }
+.menu-button-green { -fx-background-color: #2d6a4f; -fx-text-fill: white; -fx-font-size: 14px; -fx-pref-width: 240; -fx-pref-height: 40; }
+.menu-button-green:hover { -fx-background-color: #40916c; }
+.error-label { -fx-text-fill: #c0392b; }
+.result-label { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #1b4332; }

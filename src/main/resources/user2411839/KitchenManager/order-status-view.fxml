@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="user_2411839_controller.OrderStatusController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <Button mnemonicParsing="false" onAction="#onDashboardClick" text="Dashboard" textFill="#2c4fff" />
+    <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Track Order Status" />
+    <TableView fx:id="orderTable" prefHeight="260.0">
+        <columns>
+            <TableColumn fx:id="orderIdColumn" prefWidth="110.0" text="Order ID" />
+            <TableColumn fx:id="tableNoColumn" prefWidth="110.0" text="Table" />
+            <TableColumn fx:id="itemsColumn" prefWidth="420.0" text="Items" />
+            <TableColumn fx:id="statusColumn" prefWidth="130.0" text="Status" />
+        </columns>
+    </TableView>
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label prefWidth="150.0" text="New status" />
+        <ComboBox fx:id="statusComboBox" prefWidth="260.0" />
+    </HBox>
+    <Button onAction="#onUpdateStatusClick" text="Update Status" />
+    <Label fx:id="statusLabel" style="-fx-font-weight: bold;" text="" />
+</VBox>
