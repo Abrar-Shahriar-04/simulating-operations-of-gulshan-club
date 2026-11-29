@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="768.0" prefWidth="1532.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.imtiaz_2520903.controller.MembershipandActivityReportViewController">
+   <children>
+      <Label layoutX="70.0" layoutY="35.0" text="Membership and Activity Report" />
+      <Label layoutX="100.0" layoutY="120.0" text="Start Date" />
+      <DatePicker fx:id="DatePickerStartDate" layoutX="280.0" layoutY="112.0" prefWidth="260.0" />
+      <Label layoutX="100.0" layoutY="180.0" text="End Date" />
+      <DatePicker fx:id="DatePickerEndDate" layoutX="280.0" layoutY="172.0" prefWidth="260.0" />
+      <Label layoutX="100.0" layoutY="240.0" text="Report Type" />
+      <ComboBox fx:id="ComboBoxReportType" layoutX="280.0" layoutY="232.0" prefWidth="260.0" />
+      <Label fx:id="LabelTotalMembers" layoutX="100.0" layoutY="300.0" text="Total Members:" />
+      <Label fx:id="LabelActiveMembers" layoutX="100.0" layoutY="355.0" text="Active Members:" />
+      <Label fx:id="LabelBookingTotals" layoutX="100.0" layoutY="410.0" text="Booking Totals:" />
+      <TableView fx:id="TableViewData" layoutX="100.0" layoutY="480.0" prefHeight="200.0" prefWidth="1250.0">
+         <columns>
+            <TableColumn fx:id="ColMetricCategory" prefWidth="416.7" text="Metric / Category" />
+            <TableColumn fx:id="ColCountValue" prefWidth="416.7" text="Count / Value" />
+            <TableColumn fx:id="ColDetails" prefWidth="416.7" text="Details" />
+         </columns>
+      </TableView>
+      <Button layoutX="100.0" layoutY="650.0" onAction="#handleGenerateReport" prefWidth="240.0" text="Generate Report" />
+      <Button layoutX="370.0" layoutY="650.0" onAction="#handleClearReportFilters" prefWidth="240.0" text="Clear Report Filters" />
+      <Button layoutX="640.0" layoutY="650.0" onAction="#handleBackToClubPresidentDashBoard" prefWidth="240.0" text="Back to President Dashboard" />
+      <Label fx:id="LabelShowMassage" layoutX="850.0" layoutY="700.0" prefWidth="500.0" text="Show Success Or Error Massage" />
+   </children>
+</AnchorPane>

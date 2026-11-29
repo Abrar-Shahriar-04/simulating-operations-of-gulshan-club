@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="768.0" prefWidth="1532.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.imtiaz_2520903.controller.ViewClubNoticesViewController">
+   <children>
+      <Label layoutX="70.0" layoutY="35.0" text="View Club Notices" />
+      <Label layoutX="100.0" layoutY="120.0" text="Search Notice" />
+      <TextField fx:id="TFSearchNotice" layoutX="280.0" layoutY="112.0" prefWidth="260.0" />
+      <Label layoutX="100.0" layoutY="180.0" text="Notice Category" />
+      <ComboBox fx:id="ComboBoxNoticeCategory" layoutX="280.0" layoutY="172.0" prefWidth="260.0" />
+      <Label layoutX="100.0" layoutY="240.0" text="Full Notice Details" />
+      <TextArea fx:id="TANoticeDetails" layoutX="280.0" layoutY="232.0" prefHeight="75.0" prefWidth="260.0" />
+      <TableView fx:id="TableViewData" layoutX="100.0" layoutY="480.0" prefHeight="200.0" prefWidth="1250.0">
+         <columns>
+            <TableColumn fx:id="ColNoticeTitle" prefWidth="312.5" text="Title" />
+            <TableColumn fx:id="ColNoticeCategory" prefWidth="312.5" text="Category" />
+            <TableColumn fx:id="ColPublishDate" prefWidth="312.5" text="Publish Date" />
+            <TableColumn fx:id="ColImportant" prefWidth="312.5" text="Important" />
+         </columns>
+      </TableView>
+      <Button layoutX="100.0" layoutY="650.0" onAction="#handleSearchPublishedNotices" prefWidth="240.0" text="Search Published Notices" />
+      <Button layoutX="370.0" layoutY="650.0" onAction="#handleClearSearchFilters" prefWidth="240.0" text="Clear Search Filters" />
+      <Button layoutX="640.0" layoutY="650.0" onAction="#handleBackToClubMemberDashBoard" prefWidth="240.0" text="Back to Member Dashboard" />
+   </children>
+</AnchorPane>

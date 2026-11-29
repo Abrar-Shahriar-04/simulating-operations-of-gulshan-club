@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="768.0" prefWidth="1532.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.imtiaz_2520903.controller.ClubPresidentDashboardViewController">
+   <children>
+      <Label layoutX="70.0" layoutY="35.0" text="Gulshan Club - President Dashboard" />
+      <Label layoutX="70.0" layoutY="90.0" text="Welcome to Gulshan Club" />
+      <Button layoutX="70.0" layoutY="160.0" onAction="#handleRegisterNewMember" prefWidth="420.0" text="Register New Member" />
+      <Button layoutX="70.0" layoutY="250.0" onAction="#handleUpdateMemberInformation" prefWidth="420.0" text="Update Member Information" />
+      <Button layoutX="70.0" layoutY="340.0" onAction="#handleManageMembershipStatus" prefWidth="420.0" text="Manage Membership Status" />
+      <Button layoutX="70.0" layoutY="430.0" onAction="#handleManageClubFacilities" prefWidth="420.0" text="Manage Club Facilities" />
+      <Button layoutX="70.0" layoutY="520.0" onAction="#handleManageStaffDutySchedule" prefWidth="420.0" text="Staff Duty Schedule" />
+      <Button layoutX="650.0" layoutY="160.0" onAction="#handlePublishClubNotice" prefWidth="420.0" text="Publish Club Notice" />
+      <Button layoutX="650.0" layoutY="250.0" onAction="#handleMembershipActivityReport" prefWidth="420.0" text="Membership and Activity Report" />
+      <Button layoutX="650.0" layoutY="340.0" onAction="#handleFeedbackAndComplaints" prefWidth="420.0" text="Feedback and Complaints" />
+   </children>
+</AnchorPane>

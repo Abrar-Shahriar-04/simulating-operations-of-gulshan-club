@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="768.0" prefWidth="1532.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.imtiaz_2520903.controller.UpdateMemberInformationViewController">
+   <children>
+      <Label layoutX="408.0" layoutY="39.0" prefHeight="45.0" prefWidth="546.0" text="Update Member Information" />
+      <Label layoutX="180.0" layoutY="125.0" text="Member ID" />
+      <TextField fx:id="TFMemberID" layoutX="390.0" layoutY="120.0" />
+      <Button layoutX="650.0" layoutY="120.0" onAction="#handleSearchAndLoadExistingMember" text="Search" />
+      <Label layoutX="180.0" layoutY="220.0" text="Name" />
+      <TextField fx:id="TFName" layoutX="390.0" layoutY="215.0" />
+      <Label layoutX="180.0" layoutY="290.0" text="Email" />
+      <TextField fx:id="TFEmail" layoutX="390.0" layoutY="285.0" />
+      <Label layoutX="180.0" layoutY="360.0" text="Phone Number" />
+      <TextField fx:id="TFPhoneNumber" layoutX="390.0" layoutY="355.0" />
+      <Label layoutX="180.0" layoutY="430.0" text="Address" />
+      <TextField fx:id="TFAddress" layoutX="390.0" layoutY="425.0" />
+      <Label layoutX="180.0" layoutY="500.0" text="Membership Type" />
+      <ComboBox fx:id="ComboBoxMemberShipType" layoutX="390.0" layoutY="495.0" promptText="Select Membership Type" />
+      <Button layoutX="180.0" layoutY="620.0" onAction="#handleSaveUpdatedMemberInformation" text="Save Updated Member Information" />
+      <Button layoutX="570.0" layoutY="620.0" onAction="#handleClearTheForm" text="Clear The Form" />
+      <Button layoutX="820.0" layoutY="620.0" onAction="#handleBackToClubPresidentDashBoard" text="Back To Club President Dashboard" />
+      <Label fx:id="LabelShowMassage" layoutX="390.0" layoutY="680.0" prefWidth="500.0" text="Show Search Result Or Update Message" />
+   </children>
+</AnchorPane>
