@@ -14,7 +14,7 @@
       <Text layoutX="342.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Book Title" />
       <Text layoutX="62.0" layoutY="72.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Author" />
       <Text layoutX="300.0" layoutY="72.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Number of Copies" />
-      <TextField fx:id="donorName" layoutX="111.0" layoutY="17.0" />
+      <TextField fx:id="donorNameTF" layoutX="111.0" layoutY="17.0" />
       <TextField fx:id="titleTF" layoutX="407.0" layoutY="17.0" />
       <TextField fx:id="authorTF" layoutX="111.0" layoutY="55.0" />
       <TextField fx:id="numberOfCopiesTF" layoutX="407.0" layoutY="55.0" />
