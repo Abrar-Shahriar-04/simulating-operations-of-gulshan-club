@@ -24,5 +24,6 @@
       </TableView>
       <Button layoutX="362.0" layoutY="27.0" mnemonicParsing="false" onAction="#searchButtonOA" text="Search" />
       <Button layoutX="480.0" layoutY="316.0" mnemonicParsing="false" onAction="#backButtonOA" text="Back" />
+      <Button layoutX="480.0" layoutY="27.0" mnemonicParsing="false" onAction="#resetButtonOA" text="Reset" />
    </children>
 </AnchorPane>

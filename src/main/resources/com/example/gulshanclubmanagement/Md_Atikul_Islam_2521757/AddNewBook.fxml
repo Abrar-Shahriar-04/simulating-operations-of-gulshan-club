@@ -17,5 +17,6 @@
       <TextField fx:id="totalCopiesTF" layoutX="120.0" layoutY="79.0" />
       <ComboBox fx:id="categoryCB" layoutX="402.0" layoutY="78.0" prefWidth="150.0" />
       <Button layoutX="211.0" layoutY="148.0" mnemonicParsing="false" onAction="#addButtonOA" text="Add the Book to the Inventory" />
+      <Button layoutX="280.0" layoutY="219.0" mnemonicParsing="false" onAction="#backButtonOA" text="Back" />
    </children>
 </AnchorPane>
