@@ -7,19 +7,25 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane prefHeight="480.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gulshanclubmanagement.Abrar_2530766.Club_Receptionist.Controller.PhoneDirectoryController">
+<AnchorPane prefHeight="500.0" prefWidth="680.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gulshanclubmanagement.Abrar_2530766.Club_Receptionist.Controller.PhoneDirectoryController">
     <children>
-        <Label layoutX="25.0" layoutY="15.0" text="Internal Department Phone Directory" />
-        <TextField fx:id="searchDeptField" layoutX="25.0" layoutY="50.0" prefWidth="220.0" promptText="Search Department" />
-        <Button layoutX="260.0" layoutY="50.0" mnemonicParsing="false" onAction="#searchDepartment" text="Search" />
-        <Button layoutX="325.0" layoutY="50.0" mnemonicParsing="false" onAction="#showAllDepartments" text="Show All" />
-        <TableView fx:id="directoryTable" layoutX="25.0" layoutY="95.0" prefHeight="320.0" prefWidth="600.0">
+        <Label layoutX="25.0" layoutY="15.0" text="Internal Phone Directory" />
+        <Label layoutX="25.0" layoutY="50.0" text="Department:" />
+        <TextField fx:id="departmentField" layoutX="115.0" layoutY="46.0" prefWidth="150.0" />
+        <Label layoutX="285.0" layoutY="50.0" text="Extension:" />
+        <TextField fx:id="extensionField" layoutX="360.0" layoutY="46.0" prefWidth="110.0" />
+        <Label layoutX="25.0" layoutY="85.0" text="Phone No:" />
+        <TextField fx:id="phoneField" layoutX="115.0" layoutY="81.0" prefWidth="150.0" />
+        <Button layoutX="285.0" layoutY="81.0" mnemonicParsing="false" onAction="#addContact" text="Add" />
+        <Button layoutX="340.0" layoutY="81.0" mnemonicParsing="false" onAction="#updateContact" text="Update Selected" />
+        <Button layoutX="460.0" layoutY="81.0" mnemonicParsing="false" onAction="#deleteContact" text="Delete" />
+        <TableView fx:id="directoryTable" layoutX="25.0" layoutY="130.0" onMouseClicked="#handleRowSelect" prefHeight="300.0" prefWidth="630.0">
             <columns>
-                <TableColumn fx:id="colDepartment" prefWidth="220.0" text="Department" />
-                <TableColumn fx:id="colExtension" prefWidth="180.0" text="Extension No" />
-                <TableColumn fx:id="colHotline" prefWidth="200.0" text="Emergency Hotline" />
+                <TableColumn fx:id="colDepartment" prefWidth="240.0" text="Department" />
+                <TableColumn fx:id="colExtension" prefWidth="170.0" text="Extension" />
+                <TableColumn fx:id="colPhone" prefWidth="220.0" text="Phone Number" />
             </columns>
         </TableView>
-        <Button layoutX="25.0" layoutY="430.0" mnemonicParsing="false" onAction="#backToDashboard" text="Back" />
+        <Button layoutX="25.0" layoutY="445.0" mnemonicParsing="false" onAction="#backToDashboard" text="Back" />
     </children>
 </AnchorPane>

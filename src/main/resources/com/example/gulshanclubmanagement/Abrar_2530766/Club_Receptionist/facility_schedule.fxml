@@ -4,18 +4,28 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane prefHeight="450.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gulshanclubmanagement.Abrar_2530766.Club_Receptionist.Controller.FacilityScheduleController">
+<AnchorPane prefHeight="500.0" prefWidth="680.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gulshanclubmanagement.Abrar_2530766.Club_Receptionist.Controller.FacilityScheduleController">
     <children>
-        <Label layoutX="25.0" layoutY="15.0" text="Facility Schedule and Operating Hours Board" />
-        <TableView fx:id="scheduleTable" layoutX="25.0" layoutY="55.0" prefHeight="330.0" prefWidth="600.0">
+        <Label layoutX="25.0" layoutY="15.0" text="Club Facility Schedule Board" />
+        <Label layoutX="25.0" layoutY="50.0" text="Facility Name:" />
+        <TextField fx:id="facilityField" layoutX="120.0" layoutY="46.0" prefWidth="150.0" />
+        <Label layoutX="290.0" layoutY="50.0" text="Opening Hours:" />
+        <TextField fx:id="openingField" layoutX="390.0" layoutY="46.0" prefWidth="140.0" />
+        <Label layoutX="25.0" layoutY="85.0" text="Closing Hours:" />
+        <TextField fx:id="closingField" layoutX="120.0" layoutY="81.0" prefWidth="150.0" />
+        <Button layoutX="290.0" layoutY="81.0" mnemonicParsing="false" onAction="#addFacility" text="Add" />
+        <Button layoutX="345.0" layoutY="81.0" mnemonicParsing="false" onAction="#updateFacility" text="Update Selected" />
+        <Button layoutX="465.0" layoutY="81.0" mnemonicParsing="false" onAction="#deleteFacility" text="Delete" />
+        <TableView fx:id="scheduleTable" layoutX="25.0" layoutY="130.0" onMouseClicked="#handleRowSelect" prefHeight="300.0" prefWidth="630.0">
             <columns>
-                <TableColumn fx:id="colFacility" prefWidth="220.0" text="Facility" />
-                <TableColumn fx:id="colOpening" prefWidth="190.0" text="Opening Hours" />
-                <TableColumn fx:id="colClosing" prefWidth="190.0" text="Closing Hours" />
+                <TableColumn fx:id="colFacility" prefWidth="230.0" text="Facility Name" />
+                <TableColumn fx:id="colOpening" prefWidth="200.0" text="Opening Hours" />
+                <TableColumn fx:id="colClosing" prefWidth="200.0" text="Closing Hours" />
             </columns>
         </TableView>
-        <Button layoutX="25.0" layoutY="400.0" mnemonicParsing="false" onAction="#backToDashboard" text="Back" />
+        <Button layoutX="25.0" layoutY="445.0" mnemonicParsing="false" onAction="#backToDashboard" text="Back" />
     </children>
 </AnchorPane>

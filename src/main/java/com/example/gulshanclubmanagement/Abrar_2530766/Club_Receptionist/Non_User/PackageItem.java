@@ -1,17 +1,19 @@
 package com.example.gulshanclubmanagement.Abrar_2530766.Club_Receptionist.Non_User;
 
+import java.time.LocalDate;
+
 public class PackageItem {
 
     private String memberId;
     private String courierName;
     private String trackingNumber;
-    private String date;
+    private LocalDate date;
     private String status;
 
     public PackageItem() {
     }
 
-    public PackageItem(String memberId, String courierName, String trackingNumber, String date, String status) {
+    public PackageItem(String memberId, String courierName, String trackingNumber, LocalDate date, String status) {
         this.memberId = memberId;
         this.courierName = courierName;
         this.trackingNumber = trackingNumber;
@@ -43,11 +45,11 @@ public class PackageItem {
         this.trackingNumber = trackingNumber;
     }
 
-    public String getDate() {
+    public LocalDate getDate() {
         return date;
     }
 
-    public void setDate(String date) {
+    public void setDate(LocalDate date) {
         this.date = date;
     }
 

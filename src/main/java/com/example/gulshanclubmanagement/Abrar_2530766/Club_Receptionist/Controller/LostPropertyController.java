@@ -9,6 +9,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.scene.control.DatePicker;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
@@ -16,6 +17,7 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.time.LocalDate;
 
 public class LostPropertyController {
 
@@ -26,13 +28,7 @@ public class LostPropertyController {
     private TextField locationField;
 
     @FXML
-    private TextField dateField;
-
-    @FXML
     private TextField finderField;
-
-    @FXML
-    private TextField searchKeywordField;
 
     @FXML
     private TableView<LostPropertyItem> lostTable;
@@ -53,6 +49,8 @@ public class LostPropertyController {
     private TableColumn<LostPropertyItem, String> colStatus;
 
     private static final ObservableList<LostPropertyItem> lostList = FXCollections.observableArrayList();
+    @FXML
+    private DatePicker dateField;
 
     @FXML
     public void initialize() {
@@ -64,10 +62,11 @@ public class LostPropertyController {
         lostTable.setItems(lostList);
     }
 
+    @FXML
     public void recordItem(ActionEvent event) {
         String desc = descriptionField.getText();
         String location = locationField.getText();
-        String date = dateField.getText();
+        LocalDate date = dateField.getValue();
         String finder = finderField.getText();
 
         if (desc.isEmpty()) {
@@ -79,10 +78,11 @@ public class LostPropertyController {
 
         descriptionField.clear();
         locationField.clear();
-        dateField.clear();
+        dateField.setValue(null);
         finderField.clear();
     }
 
+    @FXML
     public void markClaimed(ActionEvent event) {
         LostPropertyItem selected = lostTable.getSelectionModel().getSelectedItem();
         if (selected != null) {
@@ -91,6 +91,7 @@ public class LostPropertyController {
         }
     }
 
+    @FXML
     public void showUnclaimed(ActionEvent event) {
         ObservableList<LostPropertyItem> unclaimed = FXCollections.observableArrayList();
         for (LostPropertyItem item : lostList) {
@@ -101,28 +102,12 @@ public class LostPropertyController {
         lostTable.setItems(unclaimed);
     }
 
-    public void searchItems(ActionEvent event) {
-        String key = searchKeywordField.getText().trim().toLowerCase();
-        if (key.isEmpty()) {
-            lostTable.setItems(lostList);
-            return;
-        }
-        ObservableList<LostPropertyItem> matched = FXCollections.observableArrayList();
-        for (LostPropertyItem item : lostList) {
-            boolean matchDesc = item.getDescription() != null && item.getDescription().toLowerCase().contains(key);
-            boolean matchLoc = item.getLocationFound() != null && item.getLocationFound().toLowerCase().contains(key);
-            boolean matchFinder = item.getFinderName() != null && item.getFinderName().toLowerCase().contains(key);
-            if (matchDesc || matchLoc || matchFinder) {
-                matched.add(item);
-            }
-        }
-        lostTable.setItems(matched);
-    }
-
+    @FXML
     public void showAllItems(ActionEvent event) {
         lostTable.setItems(lostList);
     }
 
+    @FXML
     public void backToDashboard(ActionEvent event) {
         try {
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/gulshanclubmanagement/Abrar_2530766/Club_Receptionist/receptionist_dashboard.fxml"));

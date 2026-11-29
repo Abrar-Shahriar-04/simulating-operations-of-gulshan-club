@@ -32,9 +32,6 @@ public class ValetParkingController {
     private TextField timeInField;
 
     @FXML
-    private TextField searchTagField;
-
-    @FXML
     private TableView<ValetVehicle> valetTable;
 
     @FXML
@@ -64,6 +61,7 @@ public class ValetParkingController {
         valetTable.setItems(valetList);
     }
 
+    @FXML
     public void registerVehicle(ActionEvent event) {
         String memberId = memberIdField.getText();
         String license = licensePlateField.getText();
@@ -83,6 +81,7 @@ public class ValetParkingController {
         timeInField.clear();
     }
 
+    @FXML
     public void processKeyHandback(ActionEvent event) {
         ValetVehicle selected = valetTable.getSelectionModel().getSelectedItem();
         if (selected != null) {
@@ -91,25 +90,13 @@ public class ValetParkingController {
         }
     }
 
-    public void searchByTag(ActionEvent event) {
-        String tagKey = searchTagField.getText().trim().toLowerCase();
-        if (tagKey.isEmpty()) {
-            valetTable.setItems(valetList);
-            return;
-        }
-        ObservableList<ValetVehicle> matched = FXCollections.observableArrayList();
-        for (ValetVehicle car : valetList) {
-            if (car.getKeyTagNumber() != null && car.getKeyTagNumber().toLowerCase().contains(tagKey)) {
-                matched.add(car);
-            }
-        }
-        valetTable.setItems(matched);
-    }
 
+    @FXML
     public void showAllCars(ActionEvent event) {
         valetTable.setItems(valetList);
     }
 
+    @FXML
     public void backToDashboard(ActionEvent event) {
         try {
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/gulshanclubmanagement/Abrar_2530766/Club_Receptionist/receptionist_dashboard.fxml"));

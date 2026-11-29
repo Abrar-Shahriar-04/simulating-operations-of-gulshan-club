@@ -1,17 +1,19 @@
 package com.example.gulshanclubmanagement.Abrar_2530766.Club_Receptionist.Non_User;
 
+import java.time.LocalDate;
+
 public class LostPropertyItem {
 
     private String description;
     private String locationFound;
-    private String date;
+    private LocalDate date;
     private String finderName;
     private String status;
 
     public LostPropertyItem() {
     }
 
-    public LostPropertyItem(String description, String locationFound, String date, String finderName, String status) {
+    public LostPropertyItem(String description, String locationFound, LocalDate date, String finderName, String status) {
         this.description = description;
         this.locationFound = locationFound;
         this.date = date;
@@ -35,11 +37,11 @@ public class LostPropertyItem {
         this.locationFound = locationFound;
     }
 
-    public String getDate() {
+    public LocalDate getDate() {
         return date;
     }
 
-    public void setDate(String date) {
+    public void setDate(LocalDate date) {
         this.date = date;
     }
 

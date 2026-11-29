@@ -9,6 +9,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.scene.control.DatePicker;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
@@ -16,6 +17,7 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.time.LocalDate;
 
 public class PackageDeskController {
 
@@ -27,12 +29,6 @@ public class PackageDeskController {
 
     @FXML
     private TextField trackingField;
-
-    @FXML
-    private TextField dateField;
-
-    @FXML
-    private TextField searchMemberField;
 
     @FXML
     private TableView<PackageItem> packageTable;
@@ -53,6 +49,8 @@ public class PackageDeskController {
     private TableColumn<PackageItem, String> colStatus;
 
     private static final ObservableList<PackageItem> packageList = FXCollections.observableArrayList();
+    @FXML
+    private DatePicker dateField;
 
     @FXML
     public void initialize() {
@@ -64,11 +62,12 @@ public class PackageDeskController {
         packageTable.setItems(packageList);
     }
 
+    @FXML
     public void logPackage(ActionEvent event) {
         String memberId = memberIdField.getText();
         String courier = courierField.getText();
         String tracking = trackingField.getText();
-        String date = dateField.getText();
+        LocalDate date = dateField.getValue();
 
         if (memberId.isEmpty() || tracking.isEmpty()) {
             return;
@@ -80,9 +79,10 @@ public class PackageDeskController {
         memberIdField.clear();
         courierField.clear();
         trackingField.clear();
-        dateField.clear();
+        dateField.setValue(null);
     }
 
+    @FXML
     public void markPickedUp(ActionEvent event) {
         PackageItem selected = packageTable.getSelectionModel().getSelectedItem();
         if (selected != null) {
@@ -91,6 +91,7 @@ public class PackageDeskController {
         }
     }
 
+    @FXML
     public void showPendingOnly(ActionEvent event) {
         ObservableList<PackageItem> pending = FXCollections.observableArrayList();
         for (PackageItem item : packageList) {
@@ -101,25 +102,12 @@ public class PackageDeskController {
         packageTable.setItems(pending);
     }
 
-    public void searchByMemberId(ActionEvent event) {
-        String key = searchMemberField.getText().trim().toLowerCase();
-        if (key.isEmpty()) {
-            packageTable.setItems(packageList);
-            return;
-        }
-        ObservableList<PackageItem> matched = FXCollections.observableArrayList();
-        for (PackageItem item : packageList) {
-            if (item.getMemberId() != null && item.getMemberId().toLowerCase().contains(key)) {
-                matched.add(item);
-            }
-        }
-        packageTable.setItems(matched);
-    }
-
+    @FXML
     public void showAllPackages(ActionEvent event) {
         packageTable.setItems(packageList);
     }
 
+    @FXML
     public void backToDashboard(ActionEvent event) {
         try {
             FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/gulshanclubmanagement/Abrar_2530766/Club_Receptionist/receptionist_dashboard.fxml"));
